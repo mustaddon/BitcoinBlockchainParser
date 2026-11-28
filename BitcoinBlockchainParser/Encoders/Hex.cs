@@ -2,7 +2,7 @@
 
 public static class Hex
 {
-    public static string ToHexReversed(this byte[] bytes) => ToHex(bytes.Reverse().ToArray());
+    public static string ToHexReversed(this byte[] bytes) => ToHex(Enumerable.Reverse(bytes).ToArray());
 
     public static string ToHex(this byte[] bytes)
     {

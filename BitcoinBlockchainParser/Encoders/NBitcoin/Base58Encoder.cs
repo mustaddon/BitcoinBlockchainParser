@@ -125,7 +125,7 @@ internal class Base58Encoder : DataEncoder
 
 
         result = new byte[nLeadingZeros + vchTmp.Length];
-        Array.Copy(vchTmp.Reverse().ToArray(), 0, result, nLeadingZeros, vchTmp.Length);
+        Array.Copy(Enumerable.Reverse(vchTmp).ToArray(), 0, result, nLeadingZeros, vchTmp.Length);
         return result;
     }
 }

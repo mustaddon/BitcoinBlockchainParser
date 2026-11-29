@@ -1,7 +1,8 @@
 # BitcoinBlockchainParser
 
 [![NuGet](https://img.shields.io/nuget/v/BitcoinBlockchainParser.svg)](https://www.nuget.org/packages/BitcoinBlockchainParser)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/mustaddon/BitcoinBlockchainParser/blob/main/LICENSE)
+[![dependencies](https://img.shields.io/badge/dependencies-none-brightgreen.svg)](#)
 
 A lightweight .NET library for reading raw Bitcoin block files produced by Bitcoin Core.
 
@@ -16,6 +17,7 @@ A lightweight .NET library for reading raw Bitcoin block files produced by Bitco
 - Supports SegWit and Taproot
 - Supports mainnet, testnet, and regtest
 - Supports file XOR-deobfuscation (Bitcoin Core 28.0 or newer)
+- Zero dependencies
 
 
 ## Requirements
@@ -144,4 +146,4 @@ A runnable console example is available at [ExampleApp/Program.cs](https://githu
 
 ## License
 
-MIT - see [LICENSE](LICENSE).
+MIT - see [LICENSE](https://github.com/mustaddon/BitcoinBlockchainParser/blob/main/LICENSE).

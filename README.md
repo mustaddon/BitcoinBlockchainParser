@@ -101,8 +101,6 @@ foreach (var block in blockchain.EnumerateBlocksOrdered().Skip(50).Take(20))
 
 Ordered parsing needs to connect block hashes and may buffer out-of-order blocks while traversing the available files.
 
-The network affects address encoding and block magic validation.
-
 ## Transactions and addresses
 
 ```csharp
@@ -132,6 +130,8 @@ var mainnet = new Blockchain(@"C:\Bitcoin\blocks", Network.Mainnet);
 var testnet = new Blockchain(@"C:\BitcoinTestnet\blocks", Network.Testnet3);
 var regtest = new Blockchain(@"C:\BitcoinRegtest\blocks", Network.Regtest);
 ```
+
+The network affects address encoding and block magic validation.
 
 ## Example application
 

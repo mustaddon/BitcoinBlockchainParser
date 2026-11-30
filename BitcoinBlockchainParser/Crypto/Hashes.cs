@@ -10,7 +10,6 @@ public static class Hashes
         return System.Security.Cryptography.SHA256.HashData(data);
 #else
         using var sha256 = new System.Security.Cryptography.SHA256Managed();
-        var hash = String.Empty;
         return sha256.ComputeHash(data);
 #endif
     }
